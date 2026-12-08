@@ -7,10 +7,7 @@
     ],
     "description": "§l§6Lost treasure waiting to be found!",
     "min_format": 15,
-    "max_format": [
-      128,
-      2
-    ]
+    "max_format": 129
   },
   "overlays": {
     "entries": [
@@ -72,13 +69,10 @@
         "directory": "26-4-overlay",
         "formats": [
           122,
-          128
+          129
         ],
         "min_format": 122,
-        "max_format": [
-          128,
-          2
-        ]
+        "max_format": 129
       }
     ]
   }
